@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Змійка</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="play-area" aria-label="Гра Змійка">
+        <div class="status-bar">
+          <div>
+            <span class="label">Рахунок</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">Рекорд</span>
+            <strong id="best">0</strong>
+          </div>
+          <div>
+            <span class="label">Швидкість</span>
+            <strong id="speed">1x</strong>
+          </div>
+        </div>
+
+        <div class="board-wrap">
+          <canvas id="board" width="600" height="600" aria-label="Ігрове поле"></canvas>
+          <div class="overlay" id="overlay">
+            <h1>Змійка</h1>
+            <p id="message">Натисніть старт або пробіл</p>
+            <button id="startButton" type="button">Старт</button>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="pauseButton" type="button" aria-label="Пауза">Пауза</button>
+          <button id="restartButton" type="button" aria-label="Нова гра">Нова гра</button>
+        </div>
+
+        <div class="touch-pad" aria-label="Керування">
+          <span></span>
+          <button type="button" data-dir="up" aria-label="Вгору">▲</button>
+          <span></span>
+          <button type="button" data-dir="left" aria-label="Ліворуч">◀</button>
+          <button type="button" data-dir="down" aria-label="Вниз">▼</button>
+          <button type="button" data-dir="right" aria-label="Праворуч">▶</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
